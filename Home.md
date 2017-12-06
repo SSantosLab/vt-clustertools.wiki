@@ -20,4 +20,6 @@ Here you will find a detailed information about the codes used to perform the cl
 
 [intro]: https://github.com/SSantosLab/vt-clustertools/wiki/Introduction
 [demo]: https://github.com/SSantosLab/vt-clustertools/wiki/Demo
-[vt]: https://github.com/SSantosLab/vt-clustertools/wiki/VT_module
+[vt]: https://github.com/SSantosLab/vt-clustertools/wiki/VT-module
+[memb-assign]: https://github.com/SSantosLab/vt-clustertools/wiki/Memb-assign-module 
+[stellar-mass]: https://github.com/SSantosLab/vt-clustertools/wiki/BMAStellarMasses-module
