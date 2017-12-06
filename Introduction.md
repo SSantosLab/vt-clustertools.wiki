@@ -2,7 +2,7 @@
 
 The vt-clustertools project contains tools for ...
 
-[[https://github.com/SSantosLab/vt-clustertools/tree/master/docs/images/vtclustertools_workflow.jpg]]
+![](https://github.com/SSantosLab/vt-clustertools/tree/master/docs/images/vtclustertools_workflow.jpg)
 
 ## Installation
 
