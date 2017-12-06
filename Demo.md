@@ -1,5 +1,3 @@
-# Demo
-
 Some example usage of how to run the modules of the pipeline. 
 
 ## Assigning members of a cluster  
