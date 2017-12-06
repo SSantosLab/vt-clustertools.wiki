@@ -2,7 +2,7 @@
 
 The vt-clustertools project contains tools for ...
 
-![](https://github.com/SSantosLab/vt-clustertools/tree/master/docs/images/vtclustertools_workflow.jpg?raw=true)
+<center><img src="https://github.com/SSantosLab/vt-clustertools/raw/master/docs/images/vtclustertools_workflow.jpg" height="750"> </center>
 
 ## Installation
 
@@ -22,3 +22,5 @@ This package has only ever been tested with Python 2.7.13 and has some dependenc
 If you are having trouble using these tools, or have any questions, please raise an issue on GitHub, or you can contact the authors. 
 
 ## License
+
+This project is licensed under the MIT? license.
