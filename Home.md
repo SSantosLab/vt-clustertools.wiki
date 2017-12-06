@@ -19,4 +19,5 @@ Here you will find a detailed information about the codes used to perform the cl
 [](PageLinks:)
 
 [intro]: https://github.com/SSantosLab/vt-clustertools/wiki/Introduction
-
+[demo]: https://github.com/SSantosLab/vt-clustertools/wiki/Demo
+[vt]: https://github.com/SSantosLab/vt-clustertools/wiki/VT_module
