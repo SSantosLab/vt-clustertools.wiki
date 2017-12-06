@@ -1,10 +1,21 @@
-# Introduction
+# Overview
 
 The vt-clustertools project contains tools for ...
 
+
+
 ## Installation
 
-Requirements...
+This package has only ever been tested with Python 2.7.13 and has some dependencies.
+
+**Requirements:**
+* Anaconda 4.3.16
+* Numpy 1.11.3
+* Scipy 0.19.0
+* **w-scikit-learn**
+* **csub**
+* joblib 0.9.0b4
+
 
 ## Support
 
