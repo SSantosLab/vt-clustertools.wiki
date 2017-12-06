@@ -5,17 +5,12 @@ Here you will find a detailed information about the codes used to perform the cl
 **Table of Contents**
 
 * [Introduction][intro]
-* [Demos][demo]
+* [Demo][demo]
 * [VT module][vt]
 * [Memb-assign module][memb-assign]
 * [BMAStellarMasses module][stellar-mass]
 
   
-[](Equations:)
-
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\lambda_{\star}
-
-
 [](PageLinks:)
 
 [intro]: https://github.com/SSantosLab/vt-clustertools/wiki/Introduction
@@ -23,3 +18,8 @@ Here you will find a detailed information about the codes used to perform the cl
 [vt]: https://github.com/SSantosLab/vt-clustertools/wiki/VT-module
 [memb-assign]: https://github.com/SSantosLab/vt-clustertools/wiki/Memb-assign-module 
 [stellar-mass]: https://github.com/SSantosLab/vt-clustertools/wiki/BMAStellarMasses-module
+
+
+[](Equations:)
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\lambda_{\star}
