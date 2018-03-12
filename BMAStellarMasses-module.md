@@ -9,4 +9,4 @@ The BMA stellar mass is ...
 
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\lambda_{\star}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\mu_{\star}
