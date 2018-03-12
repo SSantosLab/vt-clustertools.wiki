@@ -22,4 +22,4 @@ Here you will find a detailed information about the codes used to perform the cl
 
 [](Equations:)
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\lambda_{\star}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\mu_{\star}
