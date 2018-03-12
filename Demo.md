@@ -2,10 +2,10 @@ Some example usage of how to run the modules of the pipeline.
 
 ## Assigning members of a cluster  
 
-To assign the members of a galaxy cluster we use the module `Memb-assign`. This module take as input a healpix ... and ... 
+To assign the members of a galaxy cluster we use the module `Memb-assign`. This module takes as input a healpix ... and ... 
 
 ```bash
-python -c \"import local_afterburner_4; local_afterburner_4.nike(cluster_pix=666)"
+python -c \"import afterburner; afterburner.nike(cluster_pix=666)"
 ```
 
 ## Measuring the red-sequence properties
